@@ -4,7 +4,7 @@ import numpy as np
 from config import *
 
 # Load current season nfl schedule from readpy
-cols = ['season','week','gameday','home_team','away_team','home_score', 'away_score', 'game_type', 'result', 'location']
+cols = ['season','week','gameday','home_team','away_team','home_score', 'away_score', 'game_type', 'result', 'location', 'spread_line']
 df = nfl.load_schedules([CURRENT_SEASON]).to_pandas()[cols]
 
 # Add flags for playoff and neutral
